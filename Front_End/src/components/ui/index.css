@@ -1,0 +1,41 @@
+/** navigate component */
+.active {
+  position: relative;
+  color: #0e2755;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.disActive {
+  position: relative;
+  color: #999;
+  transition: all 0.2s ease;
+}
+
+.disActive:hover {
+  color: gray;
+}
+
+.active::after,
+.disActive::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  border-radius: 9999px;
+  background-color: #007eb1;
+  position: absolute;
+  bottom: 0; /* underline appears under text */
+  left: 0;
+  transition: all 0.3s ease-out;
+  transform-origin: center;
+}
+
+.active::after {
+  transform: scaleX(1);
+}
+
+.disActive::after {
+  transform: scaleX(0);
+}
+/* end of navigate component */
