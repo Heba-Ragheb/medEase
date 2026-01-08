@@ -83,7 +83,7 @@ function App() {
         <Route path="otp" element={<Otp />} />
       </Route>
 
-      <Route path="/test" element={<Test />} />
+      <Route path="/test" element={<Messenger />} />
       {/* children (pages that use this layout) like down */}
       {/* <Route index element={<Home/>}/> */}
 

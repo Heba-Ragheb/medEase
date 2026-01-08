@@ -255,7 +255,7 @@ app.use((err, req, res, next) => {
 mongoose
   .connect(process.env.DB_URL, { dbName: process.env.DB_NAME })
   .then(() => {
-    const PORT = process.env.PORT || 8080;
+    const PORT = process.env.PORT || 5050;
     server.listen(PORT, () => {
       console.log("✅ Database connected");
       console.log(`🚀 Server & Socket.IO running on http://localhost:${PORT}`);
